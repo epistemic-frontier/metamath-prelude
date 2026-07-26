@@ -1,6 +1,15 @@
-from .hilbert_rules import DEBUG_CATALOG as HILBERT_DEBUG_CATALOG
-from .hilbert_rules import DEBUG_RULES as HILBERT_DEBUG_RULES
-from .hilbert_rules import make_rules as make_hilbert_rules
-from .language import LANGUAGE
+from .language import IMP, LANGUAGE, NOT, WFF, WFF_VARIABLE, Imp, Not
+from .metamath_binding import SETMM_PRELUDE_BINDING
+from .notation import PRELUDE_UNICODE_NOTATION
 
-__all__ = ["HILBERT_DEBUG_CATALOG", "HILBERT_DEBUG_RULES", "LANGUAGE", "make_hilbert_rules"]
+__all__ = [
+    "IMP",
+    "LANGUAGE",
+    "NOT",
+    "PRELUDE_UNICODE_NOTATION",
+    "SETMM_PRELUDE_BINDING",
+    "WFF",
+    "WFF_VARIABLE",
+    "Imp",
+    "Not",
+]

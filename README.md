@@ -1,7 +1,7 @@
 # metamath-prelude
 
-`metamath-prelude` is a small Python package that exports the “prelude” layer used by ProofScaffold-based Metamath projects.
-It provides the core constants, variables, and a minimal set of foundational statements that downstream packages can depend on and link against.
+`metamath-prelude` exports the semantic foundation language used by
+ProofScaffold-based Metamath projects.
 
 ## Versioning
 
@@ -20,9 +20,14 @@ uv add metamath-prelude
 
 ## What this package contains
 
-- A ProofScaffold `build.py` entrypoint that emits the foundation frame as a linkable unit.
-- Authoring helpers for foundation syntax only (`wi` / `wn`).
+- A ProofScaffold `build.py` entrypoint generated directly from the semantic
+  language and Metamath binding.
+- One semantic constructor API: `Not(term)` and `Imp(left, right)`.
+- Unicode notation and the Set.mm backend binding as separate interfaces.
 - A documented alignment with the early part of `set.mm`.
+
+The old token-level `Builtins`, `Wff`, rule-bundle, and duplicate constructor
+APIs are intentionally not exported.
 
 ## Verification
 
