@@ -99,7 +99,7 @@ dev = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "proof-scaffold", git = "https://github.com/epistemic-frontier/proof-scaffold.git?rev=e8b4ba7ebd5907c1752fb1318c33c3eb37cb7ab9" }]
+requires-dist = [{ name = "proof-scaffold", specifier = "==0.1.0" }]
 
 [package.metadata.requires-dev]
 dev = [
@@ -186,7 +186,11 @@ wheels = [
 [[package]]
 name = "proof-scaffold"
 version = "0.1.0"
-source = { git = "https://github.com/epistemic-frontier/proof-scaffold.git?rev=e8b4ba7ebd5907c1752fb1318c33c3eb37cb7ab9#e8b4ba7ebd5907c1752fb1318c33c3eb37cb7ab9" }
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/b1/74/01f453833464fae049f2686260993d3dbdad3b068d338aa6d04073d9e35e/proof_scaffold-0.1.0.tar.gz", hash = "sha256:af154edf2a0a579848657cadbc33863feb05d096aff1b926803dab582e58442f", size = 249470, upload-time = "2026-12-17T21:08:30.132Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/8b/78/99be9748fe0efe6fd996ae06e15355024d536fe266de11a0797192ae6318/proof_scaffold-0.1.0-py3-none-any.whl", hash = "sha256:e693e1e087afb35b3cb8b0ec55dcd45b15c746199b9edcc780f719792a74d861", size = 296303, upload-time = "2026-12-17T21:08:28.836Z" },
+]
 
 [[package]]
 name = "pygments"

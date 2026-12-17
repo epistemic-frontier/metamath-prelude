@@ -69,7 +69,3 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 100
 target-version = "py311"
-
-# Development-only source pins until the upstream 0.1.0 release is on PyPI.
-[tool.uv.sources]
-proof-scaffold = { git = "https://github.com/epistemic-frontier/proof-scaffold.git", rev = "e8b4ba7ebd5907c1752fb1318c33c3eb37cb7ab9" }
