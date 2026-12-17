@@ -5,8 +5,8 @@ It provides the core constants, variables, and a minimal set of foundational sta
 
 ## Versioning
 
-- Package version: `0.0.7`
-- ProofScaffold dependency: `proof-scaffold==0.0.13`
+- Package version `0.0.8`
+- Requires Python 3.11 or newer and `proof-scaffold==0.1.0`
 
 ## Installation
 
